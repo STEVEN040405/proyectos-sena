@@ -1,0 +1,101 @@
+/* diseño.css */
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #dde9f5;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Navegación */
+nav {
+  background-color: #004080;
+  padding: 15px 20px;
+  margin-bottom: 30px;
+  border-radius: 8px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-right: 25px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffd700; /* Amarillo dorado */
+}
+
+/* Encabezados */
+h1, h2 {
+  margin-bottom: 15px;
+  color: #00264d;
+}
+
+h1 {
+  font-size: 2.8rem;
+}
+
+h2 {
+  font-size: 2rem;
+  border-bottom: 2px solid #004080;
+  padding-bottom: 8px;
+  margin-top: 30px;
+}
+
+/* Imágenes */
+img {
+  border-radius: 10px;
+  margin-bottom: 20px;
+  max-width: 100%;
+  height: auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Listas */
+ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+}
+
+/* Párrafos */
+p {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+/* Estilo para citas */
+p em, blockquote {
+  font-style: italic;
+  color: #555;
+  margin-left: 15px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+}
